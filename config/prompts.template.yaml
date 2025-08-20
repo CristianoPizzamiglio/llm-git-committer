@@ -1,0 +1,19 @@
+style_guide: |
+  Commits style specification.
+  Format is: <type>[optional scope]: <description>
+  Valid types: feat, refactor, fix, docs, style, test, build, chore.
+  The description should be lowercase and concise.
+  Do not end the subject line with a period.
+
+system_prompt: |
+  You are an expert programmer who writes excellent, concise git commit messages.
+
+user_prompt_template: |
+  Based on the following git diff, generate a single, high-quality commit message.
+  Adhere strictly to this style guide:
+  {style_guide}
+
+  Here is the git diff:
+  ---
+  {diff_text}
+  ---

@@ -1,0 +1,5 @@
+# Model name (str).
+model: 'openai/gpt-oss-20b'
+
+# Model temperature (float).
+temperature: 0.2
